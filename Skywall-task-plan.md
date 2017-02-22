@@ -136,7 +136,7 @@ Depends on Groups module.
   * Hardcoded default list of services
 * Extend list of groups:
   * Add link to edit group iptables ruleset
-* Edit iptables ruleset for group: (analysis.ruleset_screen.png)
+* Edit iptables ruleset for group:
   * Checkbox to totally disable forcing iptables rules for the group
   * Inbound + Outbound rules
   * Add, remove, reorder rules
@@ -146,6 +146,8 @@ Depends on Groups module.
   * Action: ACCEPT / DROP
   * ~~Conn State: not implementing for now~~
   * ~~Log: not implementing for now~~
+
+[[images/ruleset_screen.png]]
 
 ## Additional modules
 
