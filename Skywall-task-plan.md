@@ -36,6 +36,7 @@
   * Issue client IDs for clients connecting for the first time
   * Keep a list of connected clients (with history perhaps)
   * Accept and save information periodically sent from clients
+  * Send commands to clients
   * Periodically send ping commands to all clients to check they are still connected
 * Backend for react frontend:
   * Serve assets for the frontend
@@ -78,7 +79,6 @@
   * extend dashboard / menu
   * extend existing screens: add columns to tables, add actions
   * custom rendering of  information periodically sent from clients
-* Function send commands to clients
 
 ## Groups module
 
