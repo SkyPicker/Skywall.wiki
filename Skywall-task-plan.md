@@ -4,12 +4,12 @@
 
 * Commandline setup tool: configure initial label and authentication key
 * Core client daemon:
-  * Prepare a separate python virtualenv for the daemon
+  * ✓ Prepare a separate python virtualenv for the daemon
   * Isolate actions that need to be run under the root from actions that better be run under a separate skywall user
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
   * Logging
 * Connection to skywall server:
-  * Connect over https websocket (or maybe just over vanilla ssl/tls socket)
+  * ✓ Connect over https websocket (or maybe just over vanilla ssl/tls socket)
   * Use configured authentication key
   * Request client ID from server when connecting for the first time
   * Keep the connection to server and reconnect if it breaks
@@ -29,10 +29,10 @@
 ### Server part
 
 * Core server daemon:
-  * Prepare a separate python virtualenv for the daemon
+  * ✓ Prepare a separate python virtualenv for the daemon
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
   * Logging
-  * Accept client connections
+  * ✓ Accept client connections
   * Issue client IDs for clients connecting for the first time
   * Keep a list of connected clients (with history perhaps)
   * Accept and save information periodically sent from clients
