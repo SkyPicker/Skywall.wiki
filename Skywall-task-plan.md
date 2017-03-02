@@ -68,6 +68,7 @@
 * Tool to install/remove a module on both the server and remotely on all clients:
   * Also on clients that are offline right now
   * Also on clients that will register in the future
+* ✓ Framework to add new commandline commands
 * Framework to add new commands for clients
 * Framework to add new information to periodically sent from clients
 * Framework to extend client part commandline setup tool
