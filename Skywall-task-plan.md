@@ -2,7 +2,10 @@
 
 ### Client part
 
-* Commandline setup tool: configure initial label and authentication key
+* Commandline setup tool:
+  * Configure connection
+  * Configure initial label
+  * Configure authentication key
 * Core client daemon:
   * ✓ Prepare a separate python virtualenv for the daemon
   * Isolate actions that need to be run under the root from actions that better be run under a separate skywall user
@@ -28,6 +31,9 @@
 
 ### Server part
 
+* Commandline setup tool:
+  * Configure server host and port
+  * Configure DB connection
 * Core server daemon:
   * ✓ Prepare a separate python virtualenv for the daemon
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
