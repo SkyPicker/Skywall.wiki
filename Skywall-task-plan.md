@@ -2,8 +2,8 @@
 
 ### Client part
 
-* Commandline setup tool:
-  * Configure connection
+* ✓ Commandline setup tool:
+  * ✓ Configure connection
   * Configure initial label
   * Configure authentication key
 * Core client daemon:
@@ -31,8 +31,8 @@
 
 ### Server part
 
-* Commandline setup tool:
-  * Configure server host and port
+* ✓ Commandline setup tool:
+  * ✓ Configure server host and port
   * Configure DB connection
 * Core server daemon:
   * ✓ Prepare a separate python virtualenv for the daemon
@@ -77,7 +77,7 @@
 * ✓ Framework to add new commandline commands
 * Framework to add new commands for clients
 * Framework to add new information to periodically sent from clients
-* Framework to extend client part commandline setup tool
+* ✓ Framework to extend client part commandline setup tool
 * Framework to extend DB
 * Framework to extend server backend API
 * Framework to emit signals for other modules to listen to
