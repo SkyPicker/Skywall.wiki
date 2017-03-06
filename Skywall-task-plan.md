@@ -33,7 +33,7 @@
 
 * ✓ Commandline setup tool:
   * ✓ Configure server host and port
-  * Configure DB connection
+  * ✓ Configure DB connection
 * Core server daemon:
   * ✓ Prepare a separate python virtualenv for the daemon
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
