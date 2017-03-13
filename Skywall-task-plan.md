@@ -45,6 +45,7 @@
   * Send commands to clients
   * Periodically send ping commands to all clients to check they are still connected
 * Backend for react frontend:
+  * ✓ Serve API
   * Serve assets for the frontend
   * Access control API: login, logout
   * Authentication key API: list, issue, revoke
@@ -79,7 +80,7 @@
 * Framework to add new information to periodically sent from clients
 * ✓ Framework to extend client part commandline setup tool
 * Framework to extend DB
-* Framework to extend server backend API
+* ✓ Framework to extend server backend API
 * Framework to emit signals for other modules to listen to
 * Framework to extend frontend:
   * add new screens
