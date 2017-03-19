@@ -14,10 +14,10 @@
 * Connection to skywall server:
   * ✓ Connect over https websocket (or maybe just over vanilla ssl/tls socket)
   * Use configured authentication key
-  * Request client ID from server when connecting for the first time
+  * ✓ Request client ID from server when connecting for the first time
   * Keep the connection to server and reconnect if it breaks
   * Periodically collect and send information to server
-  * Accept and execute commands from server
+  * ✓ Accept and execute commands from server
 * Core periodically sent information:
   * **hostname**: `hostname`
   * **uptime**: `uptime -p`
@@ -39,10 +39,10 @@
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
   * Logging
   * ✓ Accept client connections
-  * Issue client IDs for clients connecting for the first time
+  * ✓ Issue client IDs for clients connecting for the first time
   * Keep a list of connected clients (with history perhaps)
   * Accept and save information periodically sent from clients
-  * Send commands to clients
+  * ✓ Send commands to clients
   * Periodically send ping commands to all clients to check they are still connected
 * Backend for react frontend:
   * ✓ Serve API
@@ -76,7 +76,7 @@
   * Also on clients that are offline right now
   * Also on clients that will register in the future
 * ✓ Framework to add new commandline commands
-* Framework to add new commands for clients
+* ✓ Framework to add new commands for clients
 * Framework to add new information to periodically sent from clients
 * ✓ Framework to extend client part commandline setup tool
 * Framework to extend DB
