@@ -16,14 +16,14 @@
   * Use configured authentication key
   * ✓ Request client ID from server when connecting for the first time
   * Keep the connection to server and reconnect if it breaks
-  * Periodically collect and send information to server
+  * ✓ Periodically collect and send information to server
   * ✓ Accept and execute commands from server
-* Core periodically sent information:
-  * **hostname**: `hostname`
-  * **uptime**: `uptime -p`
-  * **interfaces**: `ifconfig -a` or `ip link show`
-  * **pimaryIp**: ip of primary interface (`route | grep default` to find the primary iface)
-  * **otherIps**: ips on other online interfaces
+* ✓ Core periodically sent information:
+  * ✓ **hostname**: `hostname`
+  * ✓ **uptime**: `uptime -p`
+  * ✓ **interfaces**: `ifconfig -a` or `ip link show`
+  * ✓ **pimaryIp**: ip of primary interface (`route | grep default` to find the primary iface)
+  * ✓ **otherIps**: ips on other online interfaces
 * Core commands:
   * **ping**: Check the client is connected
   * **update**: Update skywall client installation to make sure skywall client and skywall server use the same skywall version. Updating skywall client installation remotely will be quite tricky. We need to be able to somehow gracefully handle any potential problems that may arise during the remote update and report them to admin.
@@ -41,7 +41,7 @@
   * ✓ Accept client connections
   * ✓ Issue client IDs for clients connecting for the first time
   * Keep a list of connected clients (with history perhaps)
-  * Accept and save information periodically sent from clients
+  * ✓ Accept and save information periodically sent from clients
   * ✓ Send commands to clients
   * Periodically send ping commands to all clients to check they are still connected
 * Backend for react frontend:
