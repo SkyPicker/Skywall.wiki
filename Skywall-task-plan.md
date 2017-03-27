@@ -44,12 +44,12 @@
   * ✓ Accept and save information periodically sent from clients
   * ✓ Send commands to clients
   * Periodically send ping commands to all clients to check they are still connected
-* Backend for react frontend:
+* ✓ Backend for react frontend:
   * ✓ Serve API
-  * Serve assets for the frontend
+  * ✓ Serve assets for the frontend
   * Access control API: login, logout
   * Authentication key API: list, issue, revoke
-  * Authentication key API: list, issue, revoke
+  * Client API: list, change label, show info
 * Tool to update skywall installation to a new version on both the server and remotely on all clients:
   * Also on clients that are offline right now
   * Also on clients that will register in the future
@@ -57,7 +57,7 @@
 ### Server frontend
 
 * Access control
-* Dashboard / menu
+* ✓ Dashboard / menu
 * List of authentication keys:
   * Show list of valid authentication keys
   * Issue a new authentication key (valid for all clients)
