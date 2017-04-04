@@ -1,55 +1,57 @@
+Features in **bold** are done.
+
 ## Core package
 
 ### Client part
 
-* ✓ Commandline setup tool:
-  * ✓ Configure connection
+* **Commandline setup tool**:
+  * **Configure connection**
   * Configure initial label
   * Configure authentication key
 * Core client daemon:
-  * ✓ Prepare a separate python virtualenv for the daemon
+  * **Prepare a separate python virtualenv for the daemon**
   * Isolate actions that need to be run under the root from actions that better be run under a separate skywall user
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
   * Logging
-* Connection to skywall server:
-  * ✓ Connect over https websocket (or maybe just over vanilla ssl/tls socket)
+* **Connection to skywall server**:
+  * **Connect over https websocket (or maybe just over vanilla ssl/tls socket)**
   * Use configured authentication key
-  * ✓ Request client ID from server when connecting for the first time
+  * **Request client ID from server when connecting for the first time**
   * Keep the connection to server and reconnect if it breaks
-  * ✓ Periodically collect and send information to server
-  * ✓ Accept and execute commands from server
-* ✓ Core periodically sent information:
-  * ✓ **hostname**: `hostname`
-  * ✓ **uptime**: `uptime -p`
-  * ✓ **interfaces**: `ifconfig -a` or `ip link show`
-  * ✓ **pimaryIp**: ip of primary interface (`route | grep default` to find the primary iface)
-  * ✓ **otherIps**: ips on other online interfaces
+  * **Periodically collect and send information to server**
+  * **Accept and execute commands from server**
+* **Core periodically sent information:**
+  * ***hostname*: `hostname`**
+  * ***uptime*: `uptime -p`**
+  * ***interfaces*: `ifconfig -a` or `ip link show`**
+  * ***pimaryIp*: ip of primary interface (`route | grep default` to find the primary iface)**
+  * ***otherIps*: ips on other online interfaces**
 * Core commands:
-  * **ping**: Check the client is connected
-  * **update**: Update skywall client installation to make sure skywall client and skywall server use the same skywall version. Updating skywall client installation remotely will be quite tricky. We need to be able to somehow gracefully handle any potential problems that may arise during the remote update and report them to admin.
-  * **install** modules: Install new skywall modules (python packages) to the client
+  * *ping*: Check the client is connected
+  * *update*: Update skywall client installation to make sure skywall client and skywall server use the same skywall version. Updating skywall client installation remotely will be quite tricky. We need to be able to somehow gracefully handle any potential problems that may arise during the remote update and report them to admin.
+  * *install* modules: Install new skywall modules (python packages) to the client
 
 ### Server part
 
-* ✓ Commandline setup tool:
-  * ✓ Configure server host and port
-  * ✓ Configure DB connection
+* **Commandline setup tool**:
+  * **Configure server host and port**
+  * **Configure DB connection**
 * Core server daemon:
-  * ✓ Prepare a separate python virtualenv for the daemon
+  * **Prepare a separate python virtualenv for the daemon**
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
   * Logging
-  * ✓ Accept client connections
-  * ✓ Issue client IDs for clients connecting for the first time
+  * **Accept client connections**
+  * **Issue client IDs for clients connecting for the first time**
   * Keep a list of connected clients (with history perhaps)
-  * ✓ Accept and save information periodically sent from clients
-  * ✓ Send commands to clients
+  * **Accept and save information periodically sent from clients**
+  * **Send commands to clients**
   * Periodically send ping commands to all clients to check they are still connected
-* ✓ Backend for react frontend:
-  * ✓ Serve API
-  * ✓ Serve assets for the frontend
+* **Backend for react frontend**:
+  * **Serve API**
+  * **Serve assets for the frontend**
   * Access control API: login, logout
   * Authentication key API: list, issue, revoke
-  * Client API: list, change label, show info
+  * **Client API: list**, change label, **show most recent reports** and show reports history
 * Tool to update skywall installation to a new version on both the server and remotely on all clients:
   * Also on clients that are offline right now
   * Also on clients that will register in the future
@@ -57,15 +59,15 @@
 ### Server frontend
 
 * Access control
-* ✓ Dashboard / menu
+* **Dashboard / menu**
 * List of authentication keys:
   * Show list of valid authentication keys
   * Issue a new authentication key (valid for all clients)
   * Revoke an existing authentication key
-* List of clients:
-  * Show list of clients: label, ip, connected
+* **List of clients**:
+  * **Show list of clients: label, ip, connected**
   * Change client label
-  * Show information sent by clients (perhaps with history)
+  * **Show information sent by clients** (perhaps with history)
 
 ### Framework for modules
 
@@ -75,18 +77,18 @@
 * Tool to install/remove a module on both the server and remotely on all clients:
   * Also on clients that are offline right now
   * Also on clients that will register in the future
-* ✓ Framework to add new commandline commands
-* ✓ Framework to add new commands for clients
-* ✓ Framework to add new information to periodically sent from clients
-* ✓ Framework to extend client part commandline setup tool
+* **Framework to add new commandline commands**
+* **Framework to add new commands for clients**
+* **Framework to add new information to periodically sent from clients**
+* **Framework to extend client part commandline setup tool**
 * Framework to extend DB
-* ✓ Framework to extend server backend API
+* **Framework to extend server backend API**
 * Framework to emit signals for other modules to listen to
 * Framework to extend frontend:
   * add new screens
   * extend dashboard / menu
   * extend existing screens: add columns to tables, add actions
-  * custom rendering of  information periodically sent from clients
+  * **custom rendering of information periodically sent from clients**
 
 ## Groups module
 
