@@ -6,7 +6,7 @@ Features in **bold** are done.
 
 * **Commandline setup tool**:
   * **Configure connection**
-  * Configure initial label
+  * **Configure initial label**
   * Configure authentication key
 * Core client daemon:
   * **Prepare a separate python virtualenv for the daemon**
