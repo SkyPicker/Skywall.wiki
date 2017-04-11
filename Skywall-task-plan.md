@@ -51,7 +51,7 @@ Features in **bold** are done.
   * **Serve assets for the frontend**
   * Access control API: login, logout
   * Authentication key API: list, issue, revoke
-  * **Client API: list**, change label, **show most recent reports** and show reports history
+  * **Client API: list, change label, show most recent reports** and show reports history
 * Tool to update skywall installation to a new version on both the server and remotely on all clients:
   * Also on clients that are offline right now
   * Also on clients that will register in the future
@@ -66,7 +66,7 @@ Features in **bold** are done.
   * Revoke an existing authentication key
 * **List of clients**:
   * **Show list of clients: label, ip, connected**
-  * Change client label
+  * **Change client label**
   * **Show information sent by clients** (perhaps with history)
 
 ### Framework for modules
