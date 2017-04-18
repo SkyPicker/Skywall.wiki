@@ -42,7 +42,7 @@ Features in **bold** are done.
   * Logging
   * **Accept client connections**
   * **Issue client IDs for clients connecting for the first time**
-  * Keep a list of connected clients (with history perhaps)
+  * **Keep a list of connected clients** (with history perhaps)
   * **Accept and save information periodically sent from clients**
   * **Send commands to clients**
   * Periodically send ping commands to all clients to check they are still connected
@@ -83,7 +83,7 @@ Features in **bold** are done.
 * **Framework to extend client part commandline setup tool**
 * Framework to extend DB
 * **Framework to extend server backend API**
-* Framework to emit signals for other modules to listen to
+* **Framework to emit signals for other modules to listen to**
 * Framework to extend frontend:
   * add new screens
   * extend dashboard / menu
