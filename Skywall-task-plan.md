@@ -17,7 +17,7 @@ Features in **bold** are done.
   * **Connect over https websocket (or maybe just over vanilla ssl/tls socket)**
   * Use configured authentication key
   * **Request client ID from server when connecting for the first time**
-  * Keep the connection to server and reconnect if it breaks
+  * **Keep the connection to server and reconnect if it breaks**
   * **Periodically collect and send information to server**
   * **Accept and execute commands from server**
 * **Core periodically sent information:**
@@ -45,7 +45,7 @@ Features in **bold** are done.
   * **Keep a list of connected clients** (with history perhaps)
   * **Accept and save information periodically sent from clients**
   * **Send commands to clients**
-  * Periodically send ping commands to all clients to check they are still connected
+  * **Periodically send pings to all clients to check they are still connected**
 * **Backend for react frontend**:
   * **Serve API**
   * **Serve assets for the frontend**
