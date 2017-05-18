@@ -71,9 +71,9 @@ Features in **bold** are done.
 
 ### Framework for modules
 
-* Mechanism to load modules:
-  * Defined within the core python package
-  * Defined in separate python packages
+* **Mechanism to load modules:**
+  * **Defined in a local directory cloned from the repository**
+  * **Defined in a python package installed with pip**
 * Tool to install/remove a module on both the server and remotely on all clients:
   * Also on clients that are offline right now
   * Also on clients that will register in the future
@@ -81,7 +81,7 @@ Features in **bold** are done.
 * **Framework to add new commands for clients**
 * **Framework to add new information to periodically sent from clients**
 * **Framework to extend client part commandline setup tool**
-* Framework to extend DB
+* **Framework to extend DB**
 * **Framework to extend server backend API**
 * **Framework to emit signals for other modules to listen to**
 * Framework to extend frontend:
