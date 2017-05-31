@@ -84,12 +84,12 @@ Features in **bold** are done.
 * **Framework to extend DB**
 * **Framework to extend server backend API**
 * **Framework to emit signals for other modules to listen to**
-* Framework to extend frontend:
+* **Framework to extend frontend:**
   * **add new screens**
   * **extend dashboard / menu**
   * **extend existing screens: add columns to tables, add actions**
   * **custom rendering of information periodically sent from clients**
-  * reducers
+  * extend reducers
 
 ## Groups module
 
