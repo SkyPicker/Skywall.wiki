@@ -89,7 +89,7 @@ Features in **bold** are done.
   * **extend dashboard / menu**
   * **extend existing screens: add columns to tables, add actions**
   * **custom rendering of information periodically sent from clients**
-  * extend reducers
+  * **extend reducers**
 
 ## Groups module
 
@@ -129,9 +129,9 @@ Depends on Groups module.
 
 ### Server part
 
-* Extend backend for react frontend:
+* **Extend backend for react frontend:**
   * Services API: list, edit, add, remove
-  * Iptables API: edit group ruleset
+  * **Iptables API: edit** group **ruleset**
   * API to get interfaces reported by clients in a group
 * Send commands to clients to update their iptables:
   * On daemon start
@@ -147,8 +147,8 @@ Depends on Groups module.
   * Hardcoded default list of services
 * Extend list of groups:
   * Add link to edit group iptables ruleset
-* Edit iptables ruleset for group:
-  * Checkbox to totally disable forcing iptables rules for the group
+* **Edit iptables ruleset** for group:
+  * **Checkbox to totally disable forcing iptables rules** for the group
   * Inbound + Outbound rules
   * Add, remove, reorder rules
   * Interface: any + real interfaces reported by clients in the group
