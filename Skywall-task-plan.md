@@ -149,12 +149,12 @@ Depends on Groups module.
   * Add link to edit group iptables ruleset
 * **Edit iptables ruleset** for group:
   * **Checkbox to totally disable forcing iptables rules** for the group
-  * Inbound + Outbound rules
-  * Add, remove, reorder rules
-  * Interface: any + real interfaces reported by clients in the group
-  * Source: any, group, manual IP range
-  * Service: from list of defined services or explicit port
-  * Action: ACCEPT / DROP
+  * **Inbound + Outbound rules**
+  * **Add, remove, reorder rules**
+  * **Interface**: any + real interfaces reported by clients in the group
+  * **Source**: any, group, manual IP range
+  * **Service**: from list of defined services or explicit port
+  * **Action**: ACCEPT / DROP
   * ~~Conn State: not implementing for now~~
   * ~~Log: not implementing for now~~
 
