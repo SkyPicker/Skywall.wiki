@@ -91,9 +91,9 @@ Features in **bold** are done.
   * **custom rendering of information periodically sent from clients**
   * **extend reducers**
 
-## Groups module
+## Groups
 
-Defined within the core package.
+Implemented within the core package.
 
 ### Client part
 
@@ -101,21 +101,21 @@ Defined within the core package.
 
 ### Server part
 
-* Extend backend for react frontend:
-  * Group API: list, create, rename, remove, assign to client
+* **Extend backend for react frontend:**
+  * **Group API: list, create, rename, remove, assign to client**
 
 ### Server frontend
 
-* Extend list of clients:
-  * Add group label to the list of clients
-  * Change client group (allow to create a new client group)
-* List of groups:
-  * Show list of groups: label
-  * Show clients in a group
-  * Show clients with no group (i.e. the default group)
-  * Create a new group
-  * Delete a group (and unassign it from all clients in the group)
-  * Change group label
+* **Extend list of clients:**
+  * **Add group label to the list of clients**
+  * **Change client group** (allow to create a new client group)
+* **List of groups:**
+  * **Show list of groups: label**
+  * **Show clients in a group**
+  * **Show clients with no group (i.e. the default group)**
+  * **Create a new group**
+  * **Delete a group (and unassign it from all clients in the group)**
+  * **Change group label**
 
 ## Iptables module
 
