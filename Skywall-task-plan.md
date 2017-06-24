@@ -131,7 +131,7 @@ Depends on Groups module.
 
 * **Extend backend for react frontend:**
   * Services API: list, edit, add, remove
-  * **Iptables API: edit** group **ruleset**
+  * **Iptables API: edit group ruleset**
   * API to get interfaces reported by clients in a group
 * Send commands to clients to update their iptables:
   * On daemon start
