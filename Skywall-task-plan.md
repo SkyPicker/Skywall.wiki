@@ -133,11 +133,11 @@ Depends on Groups module.
   * Services API: list, edit, add, remove
   * **Iptables API: edit group ruleset**
   * API to get interfaces reported by clients in a group
-* Send commands to clients to update their iptables:
-  * On daemon start
-  * On group reassignment
-  * On group ruleset change
-  * On new client registration
+* **Send commands to clients to update their iptables:**
+  * **On daemon start**
+  * **On group reassignment**
+  * **On group ruleset change**
+  * **On new client registration**
 
 ### Server frontend
 
