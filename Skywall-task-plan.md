@@ -145,10 +145,10 @@ Depends on Groups module.
   * Show list of defined services: label, port
   * Add, remove, edit service
   * Hardcoded default list of services
-* Extend list of groups:
-  * Add link to edit group iptables ruleset
-* **Edit iptables ruleset** for group:
-  * **Checkbox to totally disable forcing iptables rules** for the group
+* **Extend list of groups:**
+  * **Add link to edit group iptables ruleset**
+* **Edit iptables ruleset for group:**
+  * **Checkbox to totally disable forcing iptables rules for the group**
   * **Inbound + Outbound rules**
   * **Add, remove, reorder rules**
   * **Interface**: any + real interfaces reported by clients in the group
