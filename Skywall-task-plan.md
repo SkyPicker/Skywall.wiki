@@ -10,7 +10,7 @@ Features in **bold** are done.
   * Configure authentication key
 * Core client daemon:
   * **Prepare a separate python virtualenv for the daemon**
-  * Isolate actions that need to be run under the root from actions that better be run under a separate skywall user
+  * **Isolate actions that need to be run under the root from actions that better be run under a separate skywall user**
   * Init.d scripts (or perhaps systemd?) to startup the daemon automatically and respawn it in case it fails
   * Logging
 * **Connection to skywall server**:
@@ -123,9 +123,9 @@ Depends on Groups module.
 
 ### Client part
 
-* Additional commands:
-  * commands to update iptables
-* Keep iptables fixed (by polling or by some kind of force)
+* **Additional commands:**
+  * **commands to update iptables**
+* **Keep iptables fixed (by polling** or by some kind of force**)**
 
 ### Server part
 
@@ -151,10 +151,10 @@ Depends on Groups module.
   * **Checkbox to totally disable forcing iptables rules for the group**
   * **Inbound + Outbound rules**
   * **Add, remove, reorder rules**
-  * **Interface**: any + real interfaces reported by clients in the group
-  * **Source**: any, group, manual IP range
-  * **Service**: from list of defined services or explicit port
-  * **Action**: ACCEPT / DROP
+  * **Interface: any** + real interfaces reported by clients in the group
+  * **Source: any** + group + **manual IP range**
+  * **Service: any** + from list of defined services + **explicit port**
+  * **Action: ACCEPT / DROP**
   * ~~Conn State: not implementing for now~~
   * ~~Log: not implementing for now~~
 
