@@ -26,8 +26,8 @@ Features in **bold** are done.
   * ***interfaces*: `ifconfig -a` or `ip link show`**
   * ***pimaryIp*: ip of primary interface (`route | grep default` to find the primary iface)**
   * ***otherIps*: ips on other online interfaces**
-* Core commands:
-  * *ping*: Check the client is connected
+* **Core commands:**
+  * ***ping*: Check the client is connected**
   * *update*: Update skywall client installation to make sure skywall client and skywall server use the same skywall version. Updating skywall client installation remotely will be quite tricky. We need to be able to somehow gracefully handle any potential problems that may arise during the remote update and report them to admin.
   * *install* modules: Install new skywall modules (python packages) to the client
 
